@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="kapt-generated-classes">
+    <CLASSES>
+      <root url="file://$MODULE_DIR$/build/classes/java/main" />
+      <root url="file://$MODULE_DIR$/build/classes/kotlin/main" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
