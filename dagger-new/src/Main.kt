@@ -8,7 +8,7 @@ fun main(){
     val student = component.getStudent()
     val address = component.getAddress()
 
-    println(factory.getConvince())
+    println(factory.getConvince().convinceName)
 
     println(address.area)
     println("${student.name} is ${student.age} years old and" +
