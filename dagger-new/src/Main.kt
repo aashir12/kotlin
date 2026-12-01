@@ -8,6 +8,8 @@ fun main(){
     val student = component.getStudent()
     val address = component.getAddress()
 
+    val company = DaggerCompanyComponent.builder().companyID(1.0).companyAddress("Bharakahu").companyOwner("Aashir Nawaz Awan").companyName("MALIK & SONS").companyNetworth(26.6).build();
+    val getCompany = company.getCompany();
     println(factory.getConvince().convinceName)
 
     println(address.area)
@@ -17,5 +19,7 @@ fun main(){
             address.area)
 
     println(address.defaultLocation())
+
+    println(getCompany.companyOwner)
 
 }
