@@ -13,5 +13,4 @@ class Work @Inject constructor(
     @Named("companyOwner")
     val companyOwner: String
 ) {
-
 }

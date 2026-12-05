@@ -1,14 +1,13 @@
 plugins {
-    id("com.android.application") version "8.7.3"
-    kotlin("android") version "2.0.21"
+    id("com.android.application")
 }
 
 android {
-    namespace = "daggernew"
+    namespace = "com.daggernew"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "daggernew"
+        applicationId = "com.daggernew"
         minSdk = 24
         targetSdk = 35
         versionCode = 1
@@ -24,12 +23,6 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
-    }
-}
-
-kotlin {
-    compilerOptions {
-        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
     }
 }
 

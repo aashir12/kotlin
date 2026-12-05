@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="CompilerConfiguration">
-    <bytecodeTargetLevel>
+    <bytecodeTargetLevel target="1.6">
+      <module name="dagger-new.app" target="17" />
       <module name="dagger-new.main" target="17" />
       <module name="dagger-new.test" target="17" />
     </bytecodeTargetLevel>

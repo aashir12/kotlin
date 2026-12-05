@@ -1,4 +1,9 @@
 pluginManagement {
+    plugins {
+        id("com.android.application") version "9.5.0"
+        kotlin("jvm") version "2.2.10"
+        kotlin("kapt") version "2.2.10"
+    }
     repositories {
         google {
             content {

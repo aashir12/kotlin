@@ -1,6 +1,7 @@
 plugins {
-    kotlin("jvm") version "2.0.21"
-    kotlin("kapt") version "2.0.21"
+    kotlin("jvm")
+    kotlin("kapt")
+    id("com.android.application") apply false
     application
 }
 
@@ -9,10 +10,10 @@ repositories {
 }
 
 dependencies {
-    implementation("com.google.dagger:dagger:2.52")
+    implementation("com.google.dagger:dagger:2.61")
     implementation("jakarta.inject:jakarta.inject-api:2.0.1")
     implementation("javax.inject:javax.inject:1")
-    kapt("com.google.dagger:dagger-compiler:2.52")
+    kapt("com.google.dagger:dagger-compiler:2.61")
 }
 
 application {
