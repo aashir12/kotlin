@@ -5,10 +5,6 @@ plugins {
     application
 }
 
-repositories {
-    mavenCentral()
-}
-
 dependencies {
     implementation("com.google.dagger:dagger:2.61")
     implementation("jakarta.inject:jakarta.inject-api:2.0.1")
