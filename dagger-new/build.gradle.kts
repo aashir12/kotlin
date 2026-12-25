@@ -13,7 +13,7 @@ dependencies {
 }
 
 application {
-    mainClass.set("MainKt")
+    mainClass.set("assignment2.AssignmentMainKt")
 }
 
 java {

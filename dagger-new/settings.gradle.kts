@@ -1,6 +1,6 @@
 pluginManagement {
     plugins {
-        id("com.android.application") version "9.5.0"
+        id("com.android.application") version "9.4.1"
         kotlin("jvm") version "2.2.10"
         kotlin("kapt") version "2.2.10"
     }
